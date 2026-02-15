@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CA Journey Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #0a1f44;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #0a1f44, #1e3c72);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: #ffb400;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        section {
+            padding: 60px 40px;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 28px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #0a1f44;
+        }
+
+        .card ul {
+            list-style: none;
+        }
+
+        .card ul li {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .community {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+        }
+
+        .community p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 16px;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .contact-form button {
+            background: #0a1f44;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #0a1f44;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+
+        @media(max-width:768px){
+            .hero h2{
+                font-size:28px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CA Journey Hub</h1>
+    <nav>
+        <a href="#foundation">Foundation</a>
+        <a href="#intermediate">Intermediate</a>
+        <a href="#articleship">Articleship</a>
+        <a href="#final">Final</a>
+        <a href="#community">Community</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Your Complete CA Journey Companion</h2>
+    <p>Structured Roadmaps | Practical Knowledge | Doubt Solving | Community Support</p>
+    <a href="#foundation" class="btn">Start Your Journey</a>
+</section>
+
+<section id="foundation">
+    <h2>CA Foundation Roadmap</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Subject Planning</h3>
+            <ul>
+                <li>Accounts Preparation Plan</li>
+                <li>Law Concept Mapping</li>
+                <li>Maths Practice Strategy</li>
+                <li>Economics Revision Guide</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Exam Strategy</h3>
+            <ul>
+                <li>4 Month Study Plan</li>
+                <li>Mock Test Analysis</li>
+                <li>Revision Technique</li>
+                <li>Time Management</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="intermediate">
+    <h2>CA Intermediate Roadmap</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Group 1</h3>
+            <ul>
+                <li>Advanced Accounting</li>
+                <li>Corporate Law</li>
+                <li>Cost & FM</li>
+                <li>Taxation Strategy</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Group 2</h3>
+            <ul>
+                <li>Audit Approach</li>
+                <li>EIS/SM Framework</li>
+                <li>Financial Management</li>
+                <li>Amendment Tracker</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="articleship">
+    <h2>Articleship Hub</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Practical Training</h3>
+            <ul>
+                <li>Internal Audit Procedures</li>
+                <li>GST Working Files</li>
+                <li>TDS Sections Guide</li>
+                <li>SAP Entry Explanation</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Professional Growth</h3>
+            <ul>
+                <li>Drafting Audit Observations</li>
+                <li>Excel Working Papers</li>
+                <li>Interview Preparation</li>
+                <li>Industrial Training Guide</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="final">
+    <h2>CA Final Strategy</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Core Subjects</h3>
+            <ul>
+                <li>FR Concept Clarity</li>
+                <li>AFM Practice Plan</li>
+                <li>DT & IDT Amendments</li>
+                <li>Case Study Discussion</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Exam Execution</h3>
+            <ul>
+                <li>Revision Strategy</li>
+                <li>Mock Evaluation</li>
+                <li>Self Assessment Tools</li>
+                <li>Attempt Planning</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="community" class="community">
+    <h2>CA Student Community</h2>
+    <p>
+        Join discussion forums, ask doubts subject-wise, connect with seniors,
+        build accountability groups and grow together in your CA journey.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Ask Your Doubt</h2>
+    <div class="contact-form">
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Write Your Query"></textarea>
+            <button type="submit">Submit Query</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    © 2026 CA Journey Hub | Designed for CA Students
+</footer>
+
+</body>
+</html>
